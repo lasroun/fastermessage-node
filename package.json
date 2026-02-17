@@ -1,0 +1,24 @@
+{
+  "name": "fastermessage-node",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node examples/usage.mjs",
+    "start:client": "node examples/addClientShopify.mjs"
+  },
+  "homepage": "https://github.com/lasroun/fastermessage-node#readme",
+  "bugs": {
+    "url": "https://github.com/lasroun/fastermessage-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lasroun/fastermessage-node.git"
+  },
+  "license": "MIT",
+  "author": "lasroun",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
